@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local database
+.database/
+
+# User uploads (seed images in backend/public/seed are committed)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build output
+frontend/dist/
+backend/coverage/
+
+# Testing
+frontend/screenshots/
+frontend/playwright-report/
+frontend/test-results/
+frontend/e2e/.auth/
+backend/tests/.tmp/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp

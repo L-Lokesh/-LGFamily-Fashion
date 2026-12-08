@@ -1,0 +1,22 @@
+{
+  "name": "generations-wear",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generations Wear - premium family fashion e-commerce store",
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-db.ps1",
+    "db:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-db.ps1",
+    "seed": "npm --prefix backend run seed",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "test:e2e": "npm --prefix frontend run test:e2e",
+    "cleanup:e2e": "npm --prefix backend run cleanup:e2e",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
