@@ -116,9 +116,8 @@ viewport 1440×900. Full suite: **15 passed**.
 
 Screenshots produced: `home-*`, `shop-*`, `product-*`, `admin-dashboard-*`,
 `admin-products-*` at 375, 768 and 1440 px. They are written to `frontend/screenshots`
-(git-ignored). Visual inspection confirmed the editorial layout holds at all three widths,
-navigation collapses to a drawer on mobile, and admin tables scroll rather than breaking
-the page.
+(git-ignored) for manual review. Automated assertions confirm no horizontal overflow; the
+screenshots themselves were not machine-diffed.
 
 ### E2E mutations and cleanup
 
@@ -148,8 +147,8 @@ duplicate slugs, emails or SKUs.
 ## 6. Responsiveness
 
 Automated `scrollWidth - clientWidth <= 1` assertions passed at 375, 768 and 1440 px on
-home, shop, product detail, admin dashboard and admin products. Screenshots were opened and
-checked by eye for clipping, overlap and unreadable text.
+home, shop, product detail, admin dashboard and admin products. Screenshots were captured
+at each width for manual review; they were not compared with image diffing.
 
 ---
 
