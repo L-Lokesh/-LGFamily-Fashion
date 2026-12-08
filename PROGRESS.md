@@ -91,6 +91,8 @@
 - [x] Full Playwright suite green: 15/15.
 - [x] Screenshots at 375 / 768 / 1440 with explicit no-horizontal-overflow assertions.
 - [x] E2E cleanup script added; demo baseline restored after test runs.
+- [x] Stabilised admin order assertions to accept seeded `GW-DEMO-*` orders so the suite
+      passes from a clean baseline, not just after other tests have created orders.
 - [x] Known defects fixed: inventory saved-state baseline, Orders retry refetch, unused
       Wishlist cart hook, E2E encoding/selector issues.
 - [x] Docs: README, PROJECT_SPEC, AGENTS, PROGRESS, TEST_RESULTS, `.env.example` files.

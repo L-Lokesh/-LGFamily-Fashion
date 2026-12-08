@@ -36,7 +36,7 @@ test.describe('admin', () => {
     await expect(page.getByRole('link', { name: 'View all' })).toHaveAttribute('href', /lowStock=true/);
 
     // Recent orders table has at least one seeded order.
-    await expect(page.getByText(/^GW-\d+/).first()).toBeVisible();
+    await expect(page.getByText(/^GW-/).first()).toBeVisible();
   });
 
   test('product create, edit and archive round trip', async ({ page }) => {
@@ -122,7 +122,7 @@ test.describe('admin', () => {
     await loginAsAdmin(page);
     await page.goto('/admin/orders');
     await expect(page.getByRole('heading', { name: 'Orders' })).toBeVisible();
-    await expect(page.getByText(/^GW-\d+/).first()).toBeVisible();
+    await expect(page.getByText(/^GW-/).first()).toBeVisible();
 
     await page.getByRole('button', { name: /Open/ }).first().click();
     await expect(page.getByRole('heading', { name: /^Order GW-/ })).toBeVisible();
@@ -198,4 +198,5 @@ test.describe('admin', () => {
     }
   });
 });
+
 
