@@ -64,7 +64,7 @@ const MAIN_CATEGORIES = [
   ['New Arrivals', 'new-arrivals', 'store'],
   ['Best Sellers', 'best-sellers', 'store'],
   ['Sale', 'sale', 'store'],
-].map(([name, slug, imageGroup]) => ({ name, slug, group: 'main', imageGroup, description: `${name} from Generations Wear.` }));
+].map(([name, slug, imageGroup]) => ({ name, slug, group: 'main', imageGroup, description: `${name} from LGFamily Fashion.` }));
 
 const COLLECTION_CATEGORIES = [
   ['Everyday Essentials', 'everyday-essentials', 'Soft, useful pieces for every day.', 'unisex'],
@@ -219,7 +219,7 @@ const BRAND_BY_AGE = {
   kids: 'Little Generations',
   teens: 'Gen Street',
   'young-adults': 'GW Studio',
-  adults: 'Generations Wear',
+  adults: 'LGFamily Fashion',
   seniors: 'Comfort Generations',
 };
 
@@ -303,7 +303,7 @@ function buildProducts(manifest) {
         ? 'Heritage Weave'
         : item.col.includes('office-formal')
           ? 'GenFormal'
-          : BRAND_BY_AGE[item.a] || 'Generations Wear');
+          : BRAND_BY_AGE[item.a] || 'LGFamily Fashion');
 
     const mrp = Math.max(item.p + 100, Math.ceil(item.p / (1 - item.d / 100) / 50) * 50 - 1);
     const discountPercent = Math.round(((mrp - item.p) / mrp) * 100);

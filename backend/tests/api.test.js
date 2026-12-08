@@ -35,7 +35,7 @@ test.after(async () => {
 test('health endpoint reports the API is running', async () => {
   const res = await request(app).get('/api/health').expect(200);
   assert.equal(res.body.success, true);
-  assert.match(res.body.message, /Generations Wear API/);
+  assert.match(res.body.message, /LGFamily Fashion API/);
 });
 
 test('product list returns pagination and respects limit', async () => {

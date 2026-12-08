@@ -74,7 +74,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads'), { maxAge: '7
 app.use('/seed', express.static(path.join(__dirname, 'public', 'seed'), { maxAge: '30d' }));
 
 app.get('/api/health', (req, res) => {
-  res.json({ success: true, message: 'Generations Wear API is running', time: new Date().toISOString() });
+  res.json({ success: true, message: 'LGFamily Fashion API is running', time: new Date().toISOString() });
 });
 app.get('/health', (req, res) => res.redirect('/api/health'));
 

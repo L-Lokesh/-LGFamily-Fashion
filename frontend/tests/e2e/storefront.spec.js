@@ -41,7 +41,7 @@ test.describe('storefront', () => {
     });
 
     await page.goto('/');
-    await expect(page.getByRole('heading', { name: /Clothing for every chapter of family/i })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /LGFamily Fashion for every generation/i })).toBeVisible();
     await expect(page.getByText('One Family. Every Generation. Every Style.').first()).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Shop by generation' })).toBeVisible();
     await expect(page.getByRole('heading', { name: /A category for every occasion/i })).toBeVisible();
@@ -58,7 +58,7 @@ test.describe('storefront', () => {
 
   test('shop filters and sorting are persisted in the URL', async ({ page }) => {
     await page.goto('/shop');
-    await expect(page.getByRole('heading', { name: 'Shop all clothing' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'LGFamily Fashion Collection' })).toBeVisible();
     await expect(page.locator('article').first()).toBeVisible();
 
     // Filter by age group through the sidebar.

@@ -13,7 +13,7 @@ const register = asyncHandler(async (req, res) => {
   const token = signToken(user._id);
   setAuthCookie(res, token);
 
-  res.status(201).json({ success: true, message: 'Welcome to Generations Wear', user: user.toSafeJSON() });
+  res.status(201).json({ success: true, message: 'Welcome to LGFamily Fashion', user: user.toSafeJSON() });
 });
 
 const login = asyncHandler(async (req, res) => {

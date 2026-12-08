@@ -185,7 +185,7 @@ async function seed() {
   let admin = await User.findOne({ email: process.env.ADMIN_EMAIL.toLowerCase() });
   if (!admin) {
     admin = await User.create({
-      name: process.env.ADMIN_NAME || 'Generations Wear Admin',
+      name: process.env.ADMIN_NAME || 'LGFamily Fashion Admin',
       email: process.env.ADMIN_EMAIL,
       password: process.env.ADMIN_PASSWORD || 'Admin@12345',
       role: 'admin',

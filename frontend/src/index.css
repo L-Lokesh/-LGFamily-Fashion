@@ -2,10 +2,9 @@
 @import '@fontsource/inter/500.css';
 @import '@fontsource/inter/600.css';
 @import '@fontsource/inter/700.css';
-@import '@fontsource/cormorant-garamond/400.css';
-@import '@fontsource/cormorant-garamond/500.css';
-@import '@fontsource/cormorant-garamond/600.css';
-@import '@fontsource/cormorant-garamond/400-italic.css';
+@import '@fontsource/playfair-display/400.css';
+@import '@fontsource/playfair-display/500.css';
+@import '@fontsource/playfair-display/600.css';
 
 @tailwind base;
 @tailwind components;
@@ -22,21 +21,21 @@
   }
 
   body {
-    @apply bg-paper font-sans text-ink antialiased;
+    @apply bg-paper font-sans text-primaryBlack antialiased;
   }
 
   ::selection {
-    @apply bg-sand text-ink;
+    @apply bg-primaryYellow text-primaryBlack;
   }
 
   h1,
   h2,
   h3 {
-    @apply font-serif font-medium tracking-tight;
+    @apply font-display font-medium tracking-tight;
   }
 
   :focus-visible {
-    outline: 2px solid #b58a5a;
+    outline: 2px solid var(--color-accentPurple, #A66BFF);
     outline-offset: 3px;
   }
 }
@@ -51,23 +50,23 @@
   }
 
   .btn-primary {
-    @apply btn border-ink bg-ink text-white hover:border-gold hover:bg-gold;
+    @apply btn border-primaryYellow bg-primaryYellow text-primaryBlack hover:border-accentPurple hover:bg-accentPurple;
   }
 
   .btn-outline {
-    @apply btn border-ink bg-transparent text-ink hover:bg-ink hover:text-white;
+    @apply btn border-ink bg-transparent text-primaryBlack hover:bg-primaryYellow hover:text-primaryBlack;
   }
 
   .btn-gold {
-    @apply btn border-gold bg-gold text-white hover:border-ink hover:bg-ink;
+    @apply btn border-accentPurple bg-accentPurple text-white hover:border-ink hover:bg-ink;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] underline-offset-4 hover:text-gold hover:underline;
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] underline-offset-4 hover:text-accentPurple hover:underline;
   }
 
   .field {
-    @apply w-full border border-ink/15 bg-white px-4 py-3 text-sm text-ink placeholder:text-muted/70 focus:border-gold focus:outline-none focus:ring-0;
+    @apply w-full border border-primaryBlack/15 bg-white px-4 py-3 text-sm text-primaryBlack placeholder:text-muted/70 focus:border-accentPurple focus:outline-none focus:ring-0;
   }
 
   .label {
@@ -75,7 +74,7 @@
   }
 
   .eyebrow {
-    @apply text-[10px] font-semibold uppercase tracking-luxe text-gold;
+    @apply text-[10px] font-semibold uppercase tracking-luxe text-accentPurple;
   }
 
   .link-underline {

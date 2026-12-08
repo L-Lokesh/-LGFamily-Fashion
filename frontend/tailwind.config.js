@@ -4,25 +4,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#1C1C1C',
+        primaryYellow: '#FFF21A',
+        primaryBlack: '#171717',
+        accentPurple: '#A66BFF',
         paper: '#FFFFFF',
-        cream: '#F8F7F4',
-        sand: '#E8DED2',
-        gold: '#B58A5A',
-        graphite: '#292929',
+        ink: '#171717',
         muted: '#777777',
-      },
-      fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       letterSpacing: {
         tightest: '-0.04em',
         luxe: '0.22em',
-      },
-      boxShadow: {
-        soft: '0 18px 60px -32px rgba(28, 28, 28, 0.35)',
-        card: '0 24px 70px -40px rgba(28, 28, 28, 0.45)',
       },
       keyframes: {
         fadeUp: {
@@ -37,6 +28,10 @@ export default {
       animation: {
         fadeUp: 'fadeUp 0.6s ease-out both',
         shimmer: 'shimmer 1.4s linear infinite',
+      },
+      fontFamily: {
+        display: ['"Playfall Display"', 'serif'],
+        body: ['Inter', 'system-ui', 'sans-serif'],
       },
     },
   },
